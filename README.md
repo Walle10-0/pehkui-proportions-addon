@@ -3,8 +3,11 @@
 Pehkui Proportions Addon adds the capability to Pehkui to control individual parts of human mob models, such as zombies and players.
 
 This allows for some silly scaling like this!
+
 ![dwarf](images/2026-10-10_20.48.03.png)
+![big head](images/2026-11-28_10.36.16.png)
 ![paper thin](images/2026-10-11_01.03.24.png)
+![enderboy](images/2026-12-01_13.57.04.png)
 
 This mod avoids the player from seeming artificially squished or shrunk and allows for much natural looking variations of size.
 It also doesn't break as much when the player is tilted, such as swimming.
