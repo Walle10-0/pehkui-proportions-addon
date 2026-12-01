@@ -5,7 +5,6 @@ import net.minecraft.resources.ResourceLocation;
 import virtuoel.pehkui.api.ScaleModifier;
 import virtuoel.pehkui.api.ScaleRegistries;
 import virtuoel.pehkui.api.ScaleTypes;
-//import virtuoel.pehkui.api.ScaleTypes;
 import virtuoel.pehkui.api.TypedScaleModifier;
 
 public class PehkuiScaleModifiers {
@@ -45,7 +44,7 @@ public class PehkuiScaleModifiers {
 	{
 		return ScaleRegistries.register(
 			ScaleRegistries.SCALE_MODIFIERS,
-			ResourceLocation.fromNamespaceAndPath(pehkuiproportions.MODID, name),
+			ResourceLocation.fromNamespaceAndPath(ModConstants.MODID, name),
 			scaleModifier
 		);
 	}

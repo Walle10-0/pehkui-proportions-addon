@@ -47,7 +47,7 @@ public class PehkuiScaleTypes {
 
         return ScaleRegistries.register(
 			ScaleRegistries.SCALE_TYPES,
-			ResourceLocation.fromNamespaceAndPath(pehkuiproportions.MODID, name),
+			ResourceLocation.fromNamespaceAndPath(ModConstants.MODID, name),
 			bob_the_builder.build()
 		);
     }
